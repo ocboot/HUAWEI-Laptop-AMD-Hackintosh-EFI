@@ -17,9 +17,9 @@
 
 ## Supported Models
 
-- **HUAWEI MateBook 13 14 & HONOR MagicBook 14 15 Ryzen** — [EFI Download](https://github.com/ocboot/HUAWEI-Laptop-AMD-Hackintosh-EFI/releases/download/latest/HUAWEI-MateBook-13-14-HONOR-MagicBook-14-15-Ryzen-EFI.7z) · [Details](https://ocboot.com/huawei-matebook-honor-magicbook-amd-efi/)
-- **HUAWEI MateBook D 14 15 & HONOR MagicBook 2019 Pro 16 Ryzen** — [EFI Download](https://github.com/ocboot/HUAWEI-Laptop-AMD-Hackintosh-EFI/releases/download/latest/HUAWEI-MateBook-D-14-15-HONOR-MagicBook-2019-Pro-16-Ryzen-EFI.7z) · [Details](https://ocboot.com/huawei-matebook-d-honor-magicbook-pro-amd-efi/)
-- **HUAWEI MateBook D 16 CREM-WXX9** — [EFI Download](https://github.com/ocboot/HUAWEI-Laptop-AMD-Hackintosh-EFI/releases/download/latest/HUAWEI-MateBook-D-16-CREM-WXX9-EFI.7z) · [Details](https://ocboot.com/huawei-matebook-d-16-crem-wxx9-efi/)
+- **HUAWEI MateBook 13 14 & HONOR MagicBook 14 15 Ryzen** — [EFI Download](https://github.com/ocboot/HUAWEI-Laptop-AMD-Hackintosh-EFI/releases/download/latest/HUAWEI-MateBook-13-14-HONOR-MagicBook-14-15-Ryzen-EFI.7z) · [Details](https://ocboot.com/huawei-matebook-honor-magicbook-amd-hackintosh-efi/)
+- **HUAWEI MateBook D 14 15 & HONOR MagicBook 2019 Pro 16 Ryzen** — [EFI Download](https://github.com/ocboot/HUAWEI-Laptop-AMD-Hackintosh-EFI/releases/download/latest/HUAWEI-MateBook-D-14-15-HONOR-MagicBook-2019-Pro-16-Ryzen-EFI.7z) · [Details](https://ocboot.com/huawei-matebook-d-honor-magicbook-pro-amd-hackintosh-efi/)
+- **HUAWEI MateBook D 16 CREM-WXX9** — [EFI Download](https://github.com/ocboot/HUAWEI-Laptop-AMD-Hackintosh-EFI/releases/download/latest/HUAWEI-MateBook-D-16-CREM-WXX9-EFI.7z) · [Details](https://ocboot.com/huawei-matebook-d-16-crem-wxx9-hackintosh-efi/)
 
 ## Installation Guide
 
